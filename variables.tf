@@ -27,7 +27,7 @@ EOT
         v.export_version == null || (contains(["1.0"], v.export_version))
       )
     ])
-    error_message = "must be one of: 1.0"
+    error_message = "must be one of: \"1.0\""
   }
   validation {
     condition = alltrue([
@@ -35,7 +35,7 @@ EOT
         contains(["OAS30"], v.specification)
       )
     ])
-    error_message = "must be one of: OAS30"
+    error_message = "must be one of: \"OAS30\""
   }
   validation {
     condition = alltrue([
@@ -43,7 +43,7 @@ EOT
         contains(["JSON", "YAML"], v.output_type)
       )
     ])
-    error_message = "must be one of: JSON, YAML"
+    error_message = "must be one of: \"JSON\", \"YAML\""
   }
 }
 
